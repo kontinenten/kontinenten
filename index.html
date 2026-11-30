@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head>
+<lang="en"><head>
 <meta charset="utf-8"><meta content="width=device-width,initial-scale=1" name="viewport">
 <meta content="#004b89" name="theme-color">
 <meta content="Kontinenten" name="description">
@@ -257,9 +257,9 @@ nav{position:sticky;top:0;z-index:5;background:var(--blue-dark);border-top:2px s
 </header>
 <nav aria-label="Main navigation" id="site-nav" class="">
 <button class="mobile-menu-toggle" type="button" aria-controls="primary-nav-links" aria-expanded="false">
-  <span class="mobile-menu-label">Sections</span><span class="mobile-menu-current">Home</span><span class="mobile-menu-icon" aria-hidden="true">☰</span>
+  <span class="mobile-menu-label">Sections</span><span class="mobile-menu-current">Editorial desk</span><span class="mobile-menu-icon" aria-hidden="true">☰</span>
 </button>
-<div class="nav-inner" id="primary-nav-links"><button class="nav-btn active" data-page="home" aria-current="page">Home</button><button class="nav-btn" data-page="opinions">Opinions</button><button class="nav-btn" data-page="interviews">Interviews</button><button class="nav-btn" data-page="reports">Reports</button><button class="nav-btn" data-page="write-for-us" type="button">Write for us</button>
+<div class="nav-inner" id="primary-nav-links"><button class="nav-btn" data-page="home">Home</button><button class="nav-btn" data-page="opinions">Opinions</button><button class="nav-btn" data-page="interviews">Interviews</button><button class="nav-btn" data-page="reports">Reports</button><button class="nav-btn" data-page="write-for-us" type="button">Write for us</button>
 <button class="nav-btn" data-page="about" type="button">About us</button></div></nav><div class="social-strip"><div class="social-topbar">
 <div class="social-links">
 <a href="https://www.instagram.com" rel="noopener noreferrer" target="_blank">Instagram</a>
@@ -267,7 +267,7 @@ nav{position:sticky;top:0;z-index:5;background:var(--blue-dark);border-top:2px s
 </div>
 </div></div>
 <main class="content" id="main-content">
-<section aria-label="Home" class="page active" id="home">
+<section aria-label="Home" class="page" id="home">
 <h2 class="headline">Europe is complicated.<br>So are we.</h2>
 <div class="section-heading"><h2>The main story</h2></div>
 <div class="feature"><div aria-label="Graphic illustration in university blue with bold EU letters" class="feature-image" role="img"><span class="micro small">The EU debate</span><b>EU<br>27</b><span class="stamp">One veto too many?</span></div><article><span class="eyebrow">Opinion · European politics</span><h3>Will the European Union abandon unanimous voting?</h3><p>With Viktor Orbán gone, can the EU move beyond the foreign-policy veto? Inês Matias examines the case for reform—and the political obstacles ahead.</p><p>By Inês Matias</p><button class="read-link" data-article="ines">Read the opinion →</button></article></div>
@@ -366,30 +366,30 @@ nav{position:sticky;top:0;z-index:5;background:var(--blue-dark);border-top:2px s
   <header class="article-header"><span class="eyebrow" id="cms-article-category"></span><h2 id="cms-article-title"></h2><p class="lede" id="cms-article-summary"></p><p class="metadata" id="cms-article-author"></p></header>
   <div class="article-body" id="cms-article-content"></div>
 </section>
-<section aria-label="Editorial newsroom" class="page" id="editor">
+<section aria-label="Editorial newsroom" class="page active" id="editor">
   <header class="page-header"><span class="kicker">Private newsroom</span><h2>Editorial desk.</h2><p>Manage Kontinenten stories, saved drafts, editorial reviews and publication.</p></header>
-  <div class="editor-setup" id="editor-setup" hidden><strong>Setup required</strong><p>Connect the Azure API and set up a users container following <code>SETUP.md</code>. The public website remains available while setup is incomplete.</p></div>
-  <section id="editor-login" class="editor-login" hidden><div class="editor-panel"><span class="eyebrow">Authorized editorial team only</span><h3>Sign in to the newsroom</h3><form id="editor-login-form">
-      <label class="form-field">Email address<input name="email" type="email" autocomplete="username" required maxlength="254"></label>
-      <label class="form-field">Password<input name="password" type="password" autocomplete="current-password" required></label>
+  <div class="editor-setup" id="editor-setup" hidden=""><strong>Setup required</strong><p>Connect the Azure API and set up a users container following <code>SETUP.md</code>. The public website remains available while setup is incomplete.</p></div>
+  <section id="editor-login" class="editor-login" hidden=""><div class="editor-panel"><span class="eyebrow">Authorized editorial team only</span><h3>Sign in to the newsroom</h3><form id="editor-login-form">
+      <label class="form-field">Email address<input name="email" type="email" autocomplete="username" required="" maxlength="254"></label>
+      <label class="form-field">Password<input name="password" type="password" autocomplete="current-password" required=""></label>
       <button class="form-submit" type="submit">Sign in →</button>
     </form><p class="form-notice" id="editor-login-message" role="status" aria-live="polite"></p><p class="small-print">Only editorial accounts approved by the administrator can access drafts and publication.</p></div></section>
-  <section id="editor-change-panel" class="editor-login" hidden><div class="editor-panel">
+  <section id="editor-change-panel" class="editor-login" hidden=""><div class="editor-panel">
     <h3>Change your password</h3><p class="small-print">Temporary passwords must be changed before accessing articles.</p>
     <form id="editor-password-form">
-      <label class="form-field">Current password<input type="password" name="old_password" autocomplete="current-password" required></label>
-      <label class="form-field">New password (12+ characters)<input type="password" name="new_password" minlength="12" maxlength="128" autocomplete="new-password" required></label>
-      <label class="form-field">Confirm new password<input type="password" name="confirm_password" minlength="12" maxlength="128" autocomplete="new-password" required></label>
+      <label class="form-field">Current password<input type="password" name="old_password" autocomplete="current-password" required=""></label>
+      <label class="form-field">New password (12+ characters)<input type="password" name="new_password" minlength="12" maxlength="128" autocomplete="new-password" required=""></label>
+      <label class="form-field">Confirm new password<input type="password" name="confirm_password" minlength="12" maxlength="128" autocomplete="new-password" required=""></label>
       <div class="editor-actions"><button type="submit" class="form-submit">Change password</button><button type="button" class="editor-secondary" id="editor-cancel-password">Cancel</button></div>
       <p class="form-notice" id="editor-password-message" role="status"></p>
     </form></div></section>
-  <section id="editor-workspace" hidden>
-    <div class="editor-toolbar"><div><span class="eyebrow">Kontinenten · Editorial control</span><p id="editor-identity" class="small-print"></p></div><div class="editor-actions"><button type="button" class="editor-secondary" id="editor-refresh">↻ Refresh</button><button type="button" class="editor-secondary" id="editor-open-password">Change password</button><button type="button" class="editor-secondary" id="editor-add-user" hidden>Add editor</button><button type="button" class="editor-secondary" id="editor-logout">Sign out</button></div></div>
-    <section id="editor-new-user-panel" class="editor-panel" hidden><h3>Add an editorial account</h3>
+  <section id="editor-workspace">
+    <div class="editor-toolbar"><div><span class="eyebrow">Kontinenten · Editorial control</span><p id="editor-identity" class="small-print">Marvin Rixinger · admin</p></div><div class="editor-actions"><button type="button" class="editor-secondary" id="editor-refresh">↻ Refresh</button><button type="button" class="editor-secondary" id="editor-open-password">Change password</button><button type="button" class="editor-secondary" id="editor-add-user">Add editor</button><button type="button" class="editor-secondary" id="editor-logout">Sign out</button></div></div>
+    <section id="editor-new-user-panel" class="editor-panel" hidden=""><h3>Add an editorial account</h3>
       <form id="editor-user-form">
-        <div class="field-grid"><label class="form-field">Name<input name="name" required maxlength="120"></label>
-          <label class="form-field">Email<input type="email" name="email" required maxlength="254"></label></div>
-        <div class="field-grid"><label class="form-field">Temporary password (12+ characters)<input type="password" name="password" required minlength="12" maxlength="128" autocomplete="new-password"></label>
+        <div class="field-grid"><label class="form-field">Name<input name="name" required="" maxlength="120"></label>
+          <label class="form-field">Email<input type="email" name="email" required="" maxlength="254"></label></div>
+        <div class="field-grid"><label class="form-field">Temporary password (12+ characters)<input type="password" name="password" required="" minlength="12" maxlength="128" autocomplete="new-password"></label>
           <label class="form-field">Role<select name="role"><option value="writer">Writer</option><option value="editor">Editor</option><option value="admin">Administrator</option></select></label></div>
         <div class="editor-actions"><button type="submit" class="form-submit">Create account</button><button type="button" class="editor-secondary" id="editor-cancel-user">Close</button></div>
         <p class="small-print">Share temporary passwords privately. New users must change them at first login.</p>
@@ -398,18 +398,18 @@ nav{position:sticky;top:0;z-index:5;background:var(--blue-dark);border-top:2px s
     <div class="editor-stats" role="group" aria-label="Article statuses"><button class="editor-stat" data-filter="all" type="button"><b id="stat-all">0</b><span>All articles</span></button><button class="editor-stat" data-filter="draft" type="button"><b id="stat-draft">0</b><span>Saved drafts</span></button><button class="editor-stat" data-filter="review" type="button"><b id="stat-review">0</b><span>Under review</span></button><button class="editor-stat" data-filter="published" type="button"><b id="stat-published">0</b><span>Published</span></button></div>
     <div class="editor-toolbar"><h3 class="editor-subhead">Article tracker</h3><button class="form-submit" id="editor-new" type="button">+ New article</button></div>
     <div id="editor-message" role="status" aria-live="polite" class="editor-message"></div>
-    <div class="editor-table-wrap"><table class="editor-table"><thead><tr><th>Article</th><th>Author</th><th>Category</th><th>Status</th><th>Updated</th><th></th></tr></thead><tbody id="editor-rows"><tr><td colspan="6">Loading articles…</td></tr></tbody></table></div>
-    <section id="editor-edit-panel" class="editor-panel editor-edit-panel" hidden><div class="editor-toolbar"><h3 class="editor-subhead" id="editor-form-heading">New article</h3><button type="button" class="editor-secondary" id="editor-cancel">Close editor ×</button></div>
+    <div class="editor-table-wrap"><table class="editor-table"><thead><tr><th>Article</th><th>Author</th><th>Category</th><th>Status</th><th>Updated</th><th></th></tr></thead><tbody id="editor-rows"><tr><td colspan="6">No articles in this category yet.</td></tr></tbody></table></div>
+    <section id="editor-edit-panel" class="editor-panel editor-edit-panel"><div class="editor-toolbar"><h3 class="editor-subhead" id="editor-form-heading">New article</h3><button type="button" class="editor-secondary" id="editor-cancel">Close editor ×</button></div>
       <form id="editor-article-form">
-        <div class="field-grid"><label class="form-field">Title *<input name="title" maxlength="220" required placeholder="Headline"></label><label class="form-field">Category *<select name="category" required><option value="opinion">Opinion</option><option value="report">Report</option><option value="interview">Interview</option></select></label></div>
-        <div class="field-grid"><label class="form-field">Author name *<input name="author_name" maxlength="120" required></label><label class="form-field">Featured on homepage?<select name="featured"><option value="false">No</option><option value="true">Yes</option></select></label></div>
-        <label class="form-field">Short summary *<textarea name="summary" rows="3" maxlength="600" required placeholder="Appears in the article list and under the headline"></textarea></label>
-        <label class="form-field">Full article *<textarea name="body" rows="15" maxlength="80000" required placeholder="Write here. Use **bold**, *italic*, and ## subheading. Separate paragraphs with a blank line."></textarea></label>
+        <div class="field-grid"><label class="form-field">Title *<input name="title" maxlength="220" required="" placeholder="Headline"></label><label class="form-field">Category *<select name="category" required=""><option value="opinion">Opinion</option><option value="report">Report</option><option value="interview">Interview</option></select></label></div>
+        <div class="field-grid"><label class="form-field">Author name *<input name="author_name" maxlength="120" required=""></label><label class="form-field">Featured on homepage?<select name="featured"><option value="false">No</option><option value="true">Yes</option></select></label></div>
+        <label class="form-field">Short summary *<textarea name="summary" rows="3" maxlength="600" required="" placeholder="Appears in the article list and under the headline"></textarea></label>
+        <label class="form-field">Full article *<textarea name="body" rows="15" maxlength="80000" required="" placeholder="Write here. Use **bold**, *italic*, and ## subheading. Separate paragraphs with a blank line."></textarea></label>
         <p class="small-print">Formatting: <code>**bold**</code>, <code>*italic*</code>, <code>## Subheading</code>; press Enter twice for a new paragraph. HTML is displayed as plain text for safety.</p>
-        <div class="editor-actions editor-edit-actions"><button class="editor-secondary" type="button" id="editor-preview-toggle">Preview</button><button class="form-submit" type="button" id="editor-save-draft">Save draft</button><button class="editor-secondary" type="button" id="editor-send-review">Send for review</button><button class="form-submit" type="button" id="editor-publish" hidden>Publish</button><button class="editor-secondary" type="button" id="editor-unpublish" hidden>Unpublish</button></div>
+        <div class="editor-actions editor-edit-actions"><button class="editor-secondary" type="button" id="editor-preview-toggle">Preview</button><button class="form-submit" type="button" id="editor-save-draft">Save draft</button><button class="editor-secondary" type="button" id="editor-send-review">Send for review</button><button class="form-submit" type="button" id="editor-publish">Publish</button><button class="editor-secondary" type="button" id="editor-unpublish" hidden="">Unpublish</button></div>
         <p id="editor-save-message" class="form-notice" role="status" aria-live="polite"></p>
       </form>
-      <div id="editor-preview" class="editor-preview" hidden><span class="eyebrow">Preview · Not public</span><h2 id="editor-preview-title"></h2><p id="editor-preview-summary" class="lede"></p><div id="editor-preview-body" class="article-body"></div></div>
+      <div id="editor-preview" class="editor-preview" hidden=""><span class="eyebrow">Preview · Not public</span><h2 id="editor-preview-title"></h2><p id="editor-preview-summary" class="lede"></p><div id="editor-preview-body" class="article-body"></div></div>
     </section>
   </section>
 </section>
@@ -524,5 +524,6 @@ newsletterForm?.addEventListener('submit', event => {
 });
 </script>
 <script src="./editor-config.js"></script>
-<script src="./editor.js?v=20261126-2" defer></script>
+<script src="./editor.js?v=20261126-2" defer=""></script>
+
 </body></html>
