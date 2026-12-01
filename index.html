@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"><meta content="width=device-width,initial-scale=1" name="viewport">
 <meta content="#004b89" name="theme-color">
 <meta content="Kontinenten" name="description">
@@ -249,6 +249,59 @@ nav{position:sticky;top:0;z-index:5;background:var(--blue-dark);border-top:2px s
 .editor-preview .article-body{margin:24px 0;max-width:800px}
 @media(max-width:720px){.editor-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.editor-panel{padding:19px}.editor-stat{padding:15px}.editor-stat b{font-size:32px}.editor-edit-actions>*{flex:1 1 130px}}
 
+
+/* December header redesign: white wordmark, framed desktop navigation.
+   Keeps the existing logo image, mobile menu, site colors and content. */
+.masthead {
+  background: #073255;
+  padding: 28px 24px 12px;
+}
+.continental-logo {
+  width: min(100%, 590px);
+  max-height: 150px;
+  filter: brightness(0) invert(1);
+}
+#site-nav {
+  background: #073255;
+  border-top: 0;
+  border-bottom: 2px solid #004b89;
+}
+@media (min-width: 901px) {
+  #site-nav { padding: 8px 18px 14px; }
+  #site-nav .nav-inner {
+    width: max-content;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 5px 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    border: 1.5px solid #d5e8f4;
+    border-radius: 9px;
+    background: #073255;
+  }
+  #site-nav .nav-btn {
+    padding: 14px 20px;
+    border-radius: 4px;
+    white-space: nowrap;
+    font: 700 12px Arial, sans-serif;
+    letter-spacing: 1.2px;
+    color: #fff;
+  }
+  #site-nav .nav-btn.active,
+  #site-nav .nav-btn:hover {
+    background: #8eb1d0;
+    color: #073255;
+  }
+}
+@media (max-width: 900px) {
+  .masthead { padding: 18px 14px 16px; }
+  .continental-logo { width: min(100%, 480px); max-height: 115px; }
+  /* Keep the established mobile SECTIONS hamburger menu unchanged. */
+  #site-nav { padding: 0; }
+}
+
 </style>
 <link href="./kontinenten-k-icon.png?v=2" rel="icon" type="image/png"></head>
 <body><div class="shell">
@@ -257,9 +310,9 @@ nav{position:sticky;top:0;z-index:5;background:var(--blue-dark);border-top:2px s
 </header>
 <nav aria-label="Main navigation" id="site-nav" class="">
 <button class="mobile-menu-toggle" type="button" aria-controls="primary-nav-links" aria-expanded="false">
-  <span class="mobile-menu-label">Sections</span><span class="mobile-menu-current">Editorial desk</span><span class="mobile-menu-icon" aria-hidden="true">☰</span>
+  <span class="mobile-menu-label">Sections</span><span class="mobile-menu-current">Home</span><span class="mobile-menu-icon" aria-hidden="true">☰</span>
 </button>
-<div class="nav-inner" id="primary-nav-links"><button class="nav-btn" data-page="home">Home</button><button class="nav-btn" data-page="opinions">Opinions</button><button class="nav-btn" data-page="interviews">Interviews</button><button class="nav-btn" data-page="reports">Reports</button><button class="nav-btn" data-page="write-for-us" type="button">Write for us</button>
+<div class="nav-inner" id="primary-nav-links"><button class="nav-btn active" data-page="home" aria-current="page">Home</button><button class="nav-btn" data-page="opinions">Opinions</button><button class="nav-btn" data-page="interviews">Interviews</button><button class="nav-btn" data-page="reports">Reports</button><button class="nav-btn" data-page="write-for-us" type="button">Write for us</button>
 <button class="nav-btn" data-page="about" type="button">About us</button></div></nav><div class="social-strip"><div class="social-topbar">
 <div class="social-links">
 <a href="https://www.instagram.com" rel="noopener noreferrer" target="_blank">Instagram</a>
@@ -267,7 +320,7 @@ nav{position:sticky;top:0;z-index:5;background:var(--blue-dark);border-top:2px s
 </div>
 </div></div>
 <main class="content" id="main-content">
-<section aria-label="Home" class="page" id="home">
+<section aria-label="Home" class="page active" id="home">
 <h2 class="headline">Europe is complicated.<br>So are we.</h2>
 <div class="section-heading"><h2>The main story</h2></div>
 <div class="feature"><div aria-label="Graphic illustration in university blue with bold EU letters" class="feature-image" role="img"><span class="micro small">The EU debate</span><b>EU<br>27</b><span class="stamp">One veto too many?</span></div><article><span class="eyebrow">Opinion · European politics</span><h3>Will the European Union abandon unanimous voting?</h3><p>With Viktor Orbán gone, can the EU move beyond the foreign-policy veto? Inês Matias examines the case for reform—and the political obstacles ahead.</p><p>By Inês Matias</p><button class="read-link" data-article="ines">Read the opinion →</button></article></div>
@@ -366,7 +419,7 @@ nav{position:sticky;top:0;z-index:5;background:var(--blue-dark);border-top:2px s
   <header class="article-header"><span class="eyebrow" id="cms-article-category"></span><h2 id="cms-article-title"></h2><p class="lede" id="cms-article-summary"></p><p class="metadata" id="cms-article-author"></p></header>
   <div class="article-body" id="cms-article-content"></div>
 </section>
-<section aria-label="Editorial newsroom" class="page active" id="editor">
+<section aria-label="Editorial newsroom" class="page" id="editor">
   <header class="page-header"><span class="kicker">Private newsroom</span><h2>Editorial desk.</h2><p>Manage Kontinenten stories, saved drafts, editorial reviews and publication.</p></header>
   <div class="editor-setup" id="editor-setup" hidden=""><strong>Setup required</strong><p>Connect the Azure API and set up a users container following <code>SETUP.md</code>. The public website remains available while setup is incomplete.</p></div>
   <section id="editor-login" class="editor-login" hidden=""><div class="editor-panel"><span class="eyebrow">Authorized editorial team only</span><h3>Sign in to the newsroom</h3><form id="editor-login-form">
