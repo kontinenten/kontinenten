@@ -464,3 +464,11 @@ def change_status(req):
             raise APIError(409, "This article changed. Refresh before continuing") from None
         raise
     return reply({"article": item})
+
+from applications_api import register_applications
+
+register_applications(
+    app, guarded, reply, APIError,
+    validated_identity, users_db,
+    input_json, clean_email, now, TENANT
+)
